@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 const fsv = './node_modules/@fontsource-variable';
 
 export default defineConfig({
-  site: 'https://josecarnero.org',
+  site: 'https://josecarnero.com',
   trailingSlash: 'ignore',
   integrations: [sitemap({ filter: (page) => !page.includes('/404') })],
   image: {
