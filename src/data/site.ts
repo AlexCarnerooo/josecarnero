@@ -8,7 +8,7 @@ export const site = {
   title: 'Jose Carnero · Ashtanga & Rocket Yoga en Ferrol',
   description:
     'Clases de Ashtanga y Rocket Yoga en Ferrol con Jose Carnero. Práctica basada en la alineación, la respiración y la biomecánica. Talleres y retiros.',
-  url: 'https://josecarnero.org',
+  url: 'https://josecarnero.com',
   locale: 'es_ES',
 };
 

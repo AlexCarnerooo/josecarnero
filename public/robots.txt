@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://josecarnero.org/sitemap-index.xml
+Sitemap: https://josecarnero.com/sitemap-index.xml
